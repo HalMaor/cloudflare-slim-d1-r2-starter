@@ -1,0 +1,18 @@
+{
+  "name": "cloudflare-slim-d1-r2-starter",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-25",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "slim-orders-hot",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "COLD_PACKS",
+      "bucket_name": "slim-orders-cold-packs"
+    }
+  ]
+}

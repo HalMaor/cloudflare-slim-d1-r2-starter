@@ -1,0 +1,6 @@
+node_modules/
+dist-d1/
+dist-pack/
+src/reader.mjs
+src/READER-COMPANION-LICENSE.txt
+.wrangler/

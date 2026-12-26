@@ -1,0 +1,11 @@
+{
+  "name": "cloudflare-slim-d1-r2-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Workers + Slim-D1 + R2 CF10PK02 2-GET cold-pack starter powered by CF-10 DB-Stream",
+  "scripts": {
+    "compile": "./scripts/compile-d1-r2.sh",
+    "dev": "npm run compile && npx wrangler dev",
+    "deploy": "npm run compile && npx wrangler deploy"
+  }
+}
